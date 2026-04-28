@@ -1,0 +1,277 @@
+{
+  "extraction_summary": {
+    "process_name": "Paltalk.exe",
+    "extraction_time": "Tue Apr 28 16:52:29 2026",
+    "total_items_extracted": 42
+  },
+  "extracted_data": {
+    "passwords": [],
+    "usernames": [],
+    "emails": [],
+    "tokens": [
+      {
+        "type": "Auth Token",
+        "address": "0x7ff8466f891d",
+        "token": "_requester.cc",
+        "length": 13,
+        "extraction_time": "Tue Apr 28 16:51:36 2026"
+      }
+    ],
+    "api_keys": [],
+    "session_ids": [],
+    "user_profiles": [
+      {
+        "type": "User Data",
+        "address": "0x7ff847091da3",
+        "data": ".cc",
+        "extraction_time": "Tue Apr 28 16:49:32 2026"
+      },
+      {
+        "type": "Nickname",
+        "address": "0x25f237432a0",
+        "data": "2t#_\u0002",
+        "extraction_time": "Tue Apr 28 16:49:45 2026"
+      },
+      {
+        "type": "Nickname",
+        "address": "0x25f25890220",
+        "data": "NotAllowedToLogin(QString)",
+        "extraction_time": "Tue Apr 28 16:49:45 2026"
+      },
+      {
+        "type": "Display Name",
+        "address": "0x7ff84572fc95",
+        "data": "s_function",
+        "extraction_time": "Tue Apr 28 16:49:53 2026"
+      },
+      {
+        "type": "Display Name",
+        "address": "0x7ff8458f58f7",
+        "data": ".empty()",
+        "extraction_time": "Tue Apr 28 16:49:53 2026"
+      },
+      {
+        "type": "Display Name",
+        "address": "0x7ff8459fe37a",
+        "data": ": ",
+        "extraction_time": "Tue Apr 28 16:49:53 2026"
+      }
+    ],
+    "chat_messages": [
+      {
+        "type": "Conversation",
+        "address": "0x25f25148adf",
+        "content": "_list/icons/sticker",
+        "extraction_time": "Tue Apr 28 16:50:46 2026"
+      },
+      {
+        "type": "Conversation",
+        "address": "0x25f25148c6f",
+        "content": "_list/icons/phone",
+        "extraction_time": "Tue Apr 28 16:50:46 2026"
+      },
+      {
+        "type": "Conversation",
+        "address": "0x25f25148f8f",
+        "content": "_list/icons/video",
+        "extraction_time": "Tue Apr 28 16:50:46 2026"
+      }
+    ],
+    "room_data": [
+      {
+        "type": "Room Info",
+        "address": "0x7ff79bd92c05",
+        "data": "_i_ptr",
+        "extraction_time": "Tue Apr 28 16:51:01 2026"
+      },
+      {
+        "type": "Participants",
+        "address": "0x7ff79c9df682",
+        "data": " align=\"leftthe greatestselection ofsupernaturaldependent onis mentionedallowing thewas inventedaccompanyinghis personalavailable atstudy of theon the",
+        "extraction_time": "Tue Apr 28 16:51:28 2026"
+      },
+      {
+        "type": "Participants",
+        "address": "0x7ff79c9e7e7b",
+        "data": " in thefurther developmentunder the directionis often consideredhis younger brother</td></tr></table><a http-equiv=\"X-UA-physical propertiesof British",
+        "extraction_time": "Tue Apr 28 16:51:28 2026"
+      },
+      {
+        "type": "Participants",
+        "address": "0x7ff79cfddc11",
+        "data": " align=\"leftthe greatestselection ofsupernaturaldependent onis mentionedallowing thewas inventedaccompanyinghis personalavailable atstudy of theon the",
+        "extraction_time": "Tue Apr 28 16:51:28 2026"
+      }
+    ],
+    "credentials": [
+      {
+        "type": "Password",
+        "address": "0x25f23853354",
+        "data": "_len\u0007",
+        "extraction_time": "Tue Apr 28 16:48:12 2026"
+      },
+      {
+        "type": "Password",
+        "address": "0x25f238539e6",
+        "data": "_url",
+        "extraction_time": "Tue Apr 28 16:48:12 2026"
+      },
+      {
+        "type": "Password",
+        "address": "0x25f250139dc",
+        "data": "_len\u0010",
+        "extraction_time": "Tue Apr 28 16:48:12 2026"
+      },
+      {
+        "type": "Password",
+        "address": "0x25f2501414e",
+        "data": "_url",
+        "extraction_time": "Tue Apr 28 16:48:12 2026"
+      },
+      {
+        "type": "Password",
+        "address": "0x25f25148daf",
+        "data": "_screen/icons/lock",
+        "extraction_time": "Tue Apr 28 16:48:12 2026"
+      },
+      {
+        "type": "Username",
+        "address": "0x25f2f250fed",
+        "data": " and password</span>\r\n                    </a>\r\n  ",
+        "extraction_time": "Tue Apr 28 16:48:17 2026"
+      },
+      {
+        "type": "Username",
+        "address": "0x7ff79bde59c3",
+        "data": "Chosen",
+        "extraction_time": "Tue Apr 28 16:48:17 2026"
+      },
+      {
+        "type": "Email",
+        "address": "0x25f288db82f",
+        "data": "\":\"s\"\u0017cd\u0001(_\u0002",
+        "extraction_time": "Tue Apr 28 16:48:25 2026"
+      },
+      {
+        "type": "Email",
+        "address": "0x25f288dbaf2",
+        "data": "\":null,\"bep\":null\" _m\u0001",
+        "extraction_time": "Tue Apr 28 16:48:25 2026"
+      },
+      {
+        "type": "Email",
+        "address": "0x25f288dda2f",
+        "data": "\":\"saudicrackers@gma$4o\u0001`ٍ(_\u0002",
+        "extraction_time": "Tue Apr 28 16:48:25 2026"
+      },
+      {
+        "type": "Email",
+        "address": "0x25f288ddcf2",
+        "data": "\":null,\"bep\":null,\"is_fb_enabled\"$As\u0001(_\u0002",
+        "extraction_time": "Tue Apr 28 16:48:25 2026"
+      },
+      {
+        "type": "Login",
+        "address": "0x25f2383e912",
+        "data": ".\u0018,<",
+        "extraction_time": "Tue Apr 28 16:48:35 2026"
+      },
+      {
+        "type": "Login",
+        "address": "0x25f2385344b",
+        "data": ".jsp",
+        "extraction_time": "Tue Apr 28 16:48:35 2026"
+      },
+      {
+        "type": "Credential",
+        "address": "0x7ff79bdf4649",
+        "data": "s",
+        "extraction_time": "Tue Apr 28 16:48:41 2026"
+      },
+      {
+        "type": "Credential",
+        "address": "0x7ff79c6ae3f3",
+        "data": "s:\"same-origin\"}).then(b=>b.ok?b.arrayBuffer():Pro",
+        "extraction_time": "Tue Apr 28 16:48:41 2026"
+      },
+      {
+        "type": "Credential",
+        "address": "0x7ff79c6ae88a",
+        "data": "s:\"same-origin\"}).then(e=>WebAssembly.instantiateS",
+        "extraction_time": "Tue Apr 28 16:48:41 2026"
+      },
+      {
+        "type": "Credential",
+        "address": "0x7ff79d0e67a9",
+        "data": "s:\"same-origin\"}).then(b=>b.ok?b.arrayBuffer():Pro",
+        "extraction_time": "Tue Apr 28 16:48:41 2026"
+      },
+      {
+        "type": "Credential",
+        "address": "0x7ff79d0e6c40",
+        "data": "s:\"same-origin\"}).then(e=>WebAssembly.instantiateS",
+        "extraction_time": "Tue Apr 28 16:48:41 2026"
+      },
+      {
+        "type": "Auth Token",
+        "address": "0x7ff79e1f7872",
+        "data": "_secret=",
+        "extraction_time": "Tue Apr 28 16:48:47 2026"
+      },
+      {
+        "type": "Auth Token",
+        "address": "0x7ff8466f891d",
+        "data": "_requester.cc",
+        "extraction_time": "Tue Apr 28 16:48:47 2026"
+      },
+      {
+        "type": "Session ID",
+        "address": "0x7ff84553d0ce",
+        "data": "s_.end()",
+        "extraction_time": "Tue Apr 28 16:48:54 2026"
+      },
+      {
+        "type": "Session ID",
+        "address": "0x7ff8459d1766",
+        "data": "=%s}, ",
+        "extraction_time": "Tue Apr 28 16:48:54 2026"
+      },
+      {
+        "type": "Session ID",
+        "address": "0x7ff8459d1807",
+        "data": "=",
+        "extraction_time": "Tue Apr 28 16:48:54 2026"
+      },
+      {
+        "type": "API Key",
+        "address": "0x25f1fc5662e",
+        "data": "_here",
+        "extraction_time": "Tue Apr 28 16:49:12 2026"
+      },
+      {
+        "type": "API Key",
+        "address": "0x25f1fc60c1e",
+        "data": "_here",
+        "extraction_time": "Tue Apr 28 16:49:12 2026"
+      },
+      {
+        "type": "API Key",
+        "address": "0x25f1fc60e1e",
+        "data": "_here",
+        "extraction_time": "Tue Apr 28 16:49:12 2026"
+      },
+      {
+        "type": "API Key",
+        "address": "0x25f1fcbf91e",
+        "data": "_here",
+        "extraction_time": "Tue Apr 28 16:49:12 2026"
+      },
+      {
+        "type": "API Key",
+        "address": "0x25f1ffe1594",
+        "data": "_here",
+        "extraction_time": "Tue Apr 28 16:49:12 2026"
+      }
+    ]
+  }
+}

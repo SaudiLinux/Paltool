@@ -1,0 +1,27 @@
+=== Paltalk Username Extraction Report ===
+Extraction Time: Tue Apr 28 16:55:07 2026
+Process: Paltalk.exe (PID: 22820)
+Total Usernames Found: 22
+
+
+=== USERNAME ===
+Chosen
+Clicked
+and
+email
+pattern
+
+=== NICKNAME ===
+3NAAGED
+MobaiL
+NotAllowedToLogin
+
+=== DISPLAY NAME ===
+empty
+
+=== HANDLE ===
+r_desc
+shortname
+
+=== ALIAS ===
+es_ascii

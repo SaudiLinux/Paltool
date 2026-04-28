@@ -1,0 +1,39 @@
+=== Paltalk Username Extraction Report ===
+Extraction Time: Sat Apr  4 22:53:00 2026
+Process: Paltalk.exe (PID: 9368)
+Total Usernames Found: 32
+
+
+=== USERNAME ===
+Chosen
+Clicked
+and
+email
+pattern
+
+=== NICKNAME ===
+Amee
+H_MEER_NEEM
+MSKT
+UpSiDeDoWn
+adh
+all_k
+cLo
+oord_7
+q_l
+sendyann
+uid
+want
+
+=== DISPLAY NAME ===
+empty
+
+=== HANDLE ===
+type
+
+=== ALIAS ===
+Creator
+ModDate
+es_ascii
+icu
+scope
